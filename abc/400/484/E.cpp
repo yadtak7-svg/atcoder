@@ -6,10 +6,16 @@ int main() {
     cin.tie(0);
 
     int n; cin >> n;
-    vector<int> A(n);
+    long long l, r; cin >> l >> r;
+    vector<long long> A(n);
 
     for(int i = 0; i < n; i++) {
         cin >> A[i];
+    }
+
+    int i = 0, j = 0;
+    while(i < n && j < n) {
+        
     }
 
 }
